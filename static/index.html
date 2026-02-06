@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iCloud to QuMagie Migration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>iCloud to QuMagie Migration Tool</h1>
+            <div id="auth-status">Not Authenticated</div>
+        </header>
+        
+        <main>
+            <section id="login-section">
+                <h2>Login to iCloud</h2>
+                <input type="text" id="apple-id" placeholder="Apple ID">
+                <input type="password" id="password" placeholder="Password">
+                <button onclick="login()">Login</button>
+            </section>
+
+            <section id="transfer-section" style="display:none;">
+                <div class="column" id="icloud-column">
+                    <h3>iCloud Albums</h3>
+                    <ul id="icloud-albums"></ul>
+                </div>
+                <div class="column" id="qumagie-column">
+                    <h3>QuMagie Albums</h3>
+                    <ul id="qumagie-albums"></ul>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

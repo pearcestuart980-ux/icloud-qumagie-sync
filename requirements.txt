@@ -1,0 +1,10 @@
+pyicloud
+fastapi
+uvicorn
+python-multipart
+requests
+sqlalchemy
+psycopg2-binary
+python-dotenv
+aiohttp
+aiofiles
